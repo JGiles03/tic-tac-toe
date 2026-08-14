@@ -1,0 +1,5 @@
+This will be turned based game 
+p1 cross is always first
+p2 is naughts
+if three crosses or naughts in a row then winner
+if none then draw 
